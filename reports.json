@@ -1,0 +1,1874 @@
+[
+  {
+    "week": "20250616",
+    "block": 0,
+    "plan": [
+      "system",
+      "absolute"
+    ],
+    "receipt": 111.71,
+    "quote": 111.71,
+    "family": "model",
+    "fixture": null,
+    "reference": 44.77
+  },
+  {
+    "week": "20250616",
+    "block": 1,
+    "plan": [
+      "system",
+      "quadratic"
+    ],
+    "receipt": 124.87,
+    "quote": 124.87,
+    "family": "model",
+    "fixture": null,
+    "reference": 22.11
+  },
+  {
+    "week": "20250616",
+    "block": 2,
+    "plan": [
+      "system",
+      "absolute"
+    ],
+    "receipt": 120.3,
+    "quote": 120.3,
+    "family": "model",
+    "fixture": null,
+    "reference": 40.93
+  },
+  {
+    "week": "20250616",
+    "block": 3,
+    "plan": [
+      "system",
+      "absolute"
+    ],
+    "receipt": 105.93,
+    "quote": 105.93,
+    "family": "model",
+    "fixture": null,
+    "reference": 77.89
+  },
+  {
+    "week": "20250616",
+    "block": 4,
+    "plan": [
+      "market",
+      "absolute"
+    ],
+    "receipt": 65.91,
+    "quote": 86.98,
+    "family": "model",
+    "fixture": null,
+    "reference": 65.91
+  },
+  {
+    "week": "20250616",
+    "block": 5,
+    "plan": [
+      "market",
+      "signed"
+    ],
+    "receipt": 50.43,
+    "quote": 50.43,
+    "family": "model",
+    "fixture": null,
+    "reference": 60.82
+  },
+  {
+    "week": "20250630",
+    "block": 0,
+    "plan": [
+      "market",
+      "absolute"
+    ],
+    "receipt": 46.5,
+    "quote": 46.5,
+    "family": "model",
+    "fixture": null,
+    "reference": 46.5
+  },
+  {
+    "week": "20250630",
+    "block": 1,
+    "plan": [
+      "system",
+      "absolute"
+    ],
+    "receipt": 121.93,
+    "quote": 121.93,
+    "family": "model",
+    "fixture": null,
+    "reference": 28.02
+  },
+  {
+    "week": "20250630",
+    "block": 2,
+    "plan": [
+      "system",
+      "absolute"
+    ],
+    "receipt": 120.16,
+    "quote": 120.16,
+    "family": "model",
+    "fixture": null,
+    "reference": 50.61
+  },
+  {
+    "week": "20250630",
+    "block": 3,
+    "plan": [
+      "market",
+      "absolute"
+    ],
+    "receipt": 52.89,
+    "quote": 118.23,
+    "family": "model",
+    "fixture": null,
+    "reference": 52.89
+  },
+  {
+    "week": "20250630",
+    "block": 4,
+    "plan": [
+      "market",
+      "absolute"
+    ],
+    "receipt": 48.59,
+    "quote": 48.59,
+    "family": "model",
+    "fixture": null,
+    "reference": 48.59
+  },
+  {
+    "week": "20250630",
+    "block": 5,
+    "plan": [
+      "system",
+      "signed"
+    ],
+    "receipt": -79.43,
+    "quote": -79.43,
+    "family": "model",
+    "fixture": null,
+    "reference": 73.95
+  },
+  {
+    "week": "20250707",
+    "block": 0,
+    "plan": [
+      "market",
+      "absolute"
+    ],
+    "receipt": 23.25,
+    "quote": 23.25,
+    "family": "model",
+    "fixture": null,
+    "reference": 23.25
+  },
+  {
+    "week": "20250707",
+    "block": 1,
+    "plan": [
+      "market",
+      "quadratic"
+    ],
+    "receipt": 52.03,
+    "quote": 52.03,
+    "family": "model",
+    "fixture": null,
+    "reference": 31.66
+  },
+  {
+    "week": "20250707",
+    "block": 2,
+    "plan": [
+      "market",
+      "signed"
+    ],
+    "receipt": 11.07,
+    "quote": 11.07,
+    "family": "model",
+    "fixture": null,
+    "reference": 53.54
+  },
+  {
+    "week": "20250707",
+    "block": 3,
+    "plan": [
+      "market",
+      "absolute"
+    ],
+    "receipt": 40.57,
+    "quote": 40.57,
+    "family": "model",
+    "fixture": null,
+    "reference": 40.57
+  },
+  {
+    "week": "20250707",
+    "block": 4,
+    "plan": [
+      "system",
+      "signed"
+    ],
+    "receipt": -125.3,
+    "quote": -125.3,
+    "family": "model",
+    "fixture": null,
+    "reference": 44.91
+  },
+  {
+    "week": "20250707",
+    "block": 5,
+    "plan": [
+      "market",
+      "signed"
+    ],
+    "receipt": -4.75,
+    "quote": -4.75,
+    "family": "model",
+    "fixture": null,
+    "reference": 45.79
+  },
+  {
+    "week": "20250714",
+    "block": 0,
+    "plan": [
+      "system",
+      "absolute"
+    ],
+    "receipt": 152.61,
+    "quote": 152.61,
+    "family": "model",
+    "fixture": null,
+    "reference": 54.14
+  },
+  {
+    "week": "20250714",
+    "block": 1,
+    "plan": [
+      "system",
+      "absolute"
+    ],
+    "receipt": 129.14,
+    "quote": 129.14,
+    "family": "model",
+    "fixture": null,
+    "reference": 29.05
+  },
+  {
+    "week": "20250714",
+    "block": 2,
+    "plan": [
+      "market",
+      "signed"
+    ],
+    "receipt": -17.48,
+    "quote": -151.07,
+    "family": "model",
+    "fixture": null,
+    "reference": 39.7
+  },
+  {
+    "week": "20250714",
+    "block": 3,
+    "plan": [
+      "market",
+      "absolute"
+    ],
+    "receipt": 37.38,
+    "quote": 37.38,
+    "family": "model",
+    "fixture": null,
+    "reference": 37.38
+  },
+  {
+    "week": "20250714",
+    "block": 4,
+    "plan": [
+      "market",
+      "signed"
+    ],
+    "receipt": -18.39,
+    "quote": -146.93,
+    "family": "model",
+    "fixture": null,
+    "reference": 29.86
+  },
+  {
+    "week": "20250714",
+    "block": 5,
+    "plan": [
+      "system",
+      "signed"
+    ],
+    "receipt": -158.45,
+    "quote": -158.45,
+    "family": "model",
+    "fixture": null,
+    "reference": 58.54
+  },
+  {
+    "week": "20250728",
+    "block": 0,
+    "plan": [
+      "market",
+      "absolute"
+    ],
+    "receipt": 35.09,
+    "quote": 35.09,
+    "family": "model",
+    "fixture": null,
+    "reference": 35.09
+  },
+  {
+    "week": "20250728",
+    "block": 1,
+    "plan": [
+      "system",
+      "quadratic"
+    ],
+    "receipt": 137.03,
+    "quote": 137.03,
+    "family": "model",
+    "fixture": null,
+    "reference": 26.14
+  },
+  {
+    "week": "20250728",
+    "block": 2,
+    "plan": [
+      "market",
+      "quadratic"
+    ],
+    "receipt": 46.58,
+    "quote": 46.58,
+    "family": "model",
+    "fixture": null,
+    "reference": 36.54
+  },
+  {
+    "week": "20250728",
+    "block": 3,
+    "plan": [
+      "market",
+      "absolute"
+    ],
+    "receipt": 48.34,
+    "quote": 48.34,
+    "family": "model",
+    "fixture": null,
+    "reference": 48.34
+  },
+  {
+    "week": "20250728",
+    "block": 4,
+    "plan": [
+      "market",
+      "quadratic"
+    ],
+    "receipt": 56.56,
+    "quote": 56.56,
+    "family": "model",
+    "fixture": null,
+    "reference": 49.32
+  },
+  {
+    "week": "20250728",
+    "block": 5,
+    "plan": [
+      "market",
+      "quadratic"
+    ],
+    "receipt": 60.73,
+    "quote": 60.73,
+    "family": "model",
+    "fixture": null,
+    "reference": 48.45
+  },
+  {
+    "week": "20250804",
+    "block": 0,
+    "plan": [
+      "system",
+      "absolute"
+    ],
+    "receipt": 108.59,
+    "quote": 108.59,
+    "family": "model",
+    "fixture": null,
+    "reference": 64.95
+  },
+  {
+    "week": "20250804",
+    "block": 1,
+    "plan": [
+      "market",
+      "absolute"
+    ],
+    "receipt": 29.59,
+    "quote": 29.59,
+    "family": "model",
+    "fixture": null,
+    "reference": 29.59
+  },
+  {
+    "week": "20250804",
+    "block": 2,
+    "plan": [
+      "market",
+      "absolute"
+    ],
+    "receipt": 54.25,
+    "quote": 54.25,
+    "family": "model",
+    "fixture": null,
+    "reference": 54.25
+  },
+  {
+    "week": "20250804",
+    "block": 3,
+    "plan": [
+      "system",
+      "absolute"
+    ],
+    "receipt": 105.29,
+    "quote": 105.29,
+    "family": "model",
+    "fixture": null,
+    "reference": 59.07
+  },
+  {
+    "week": "20250804",
+    "block": 4,
+    "plan": [
+      "system",
+      "absolute"
+    ],
+    "receipt": 105.88,
+    "quote": 105.88,
+    "family": "model",
+    "fixture": null,
+    "reference": 59.41
+  },
+  {
+    "week": "20250804",
+    "block": 5,
+    "plan": [
+      "market",
+      "signed"
+    ],
+    "receipt": 29.39,
+    "quote": 29.39,
+    "family": "model",
+    "fixture": null,
+    "reference": 69.29
+  },
+  {
+    "week": "20250811",
+    "block": 0,
+    "plan": [
+      "system",
+      "absolute"
+    ],
+    "receipt": 101.36,
+    "quote": 101.36,
+    "family": "model",
+    "fixture": null,
+    "reference": 52.5
+  },
+  {
+    "week": "20250811",
+    "block": 1,
+    "plan": [
+      "market",
+      "absolute"
+    ],
+    "receipt": 43.21,
+    "quote": 43.21,
+    "family": "model",
+    "fixture": null,
+    "reference": 43.21
+  },
+  {
+    "week": "20250811",
+    "block": 2,
+    "plan": [
+      "system",
+      "signed"
+    ],
+    "receipt": -99.36,
+    "quote": 35.77,
+    "family": "model",
+    "fixture": null,
+    "reference": 40.34
+  },
+  {
+    "week": "20250811",
+    "block": 3,
+    "plan": [
+      "market",
+      "quadratic"
+    ],
+    "receipt": 81.49,
+    "quote": 81.49,
+    "family": "model",
+    "fixture": null,
+    "reference": 68.07
+  },
+  {
+    "week": "20250811",
+    "block": 4,
+    "plan": [
+      "system",
+      "absolute"
+    ],
+    "receipt": 96.09,
+    "quote": 96.09,
+    "family": "model",
+    "fixture": null,
+    "reference": 48.71
+  },
+  {
+    "week": "20250811",
+    "block": 5,
+    "plan": [
+      "system",
+      "quadratic"
+    ],
+    "receipt": 63.55,
+    "quote": 63.55,
+    "family": "model",
+    "fixture": null,
+    "reference": 92.05
+  },
+  {
+    "week": "20250818",
+    "block": 0,
+    "plan": [
+      "market",
+      "absolute"
+    ],
+    "receipt": 48.29,
+    "quote": 48.29,
+    "family": "model",
+    "fixture": null,
+    "reference": 48.29
+  },
+  {
+    "week": "20250818",
+    "block": 1,
+    "plan": [
+      "market",
+      "quadratic"
+    ],
+    "receipt": 50.29,
+    "quote": 50.29,
+    "family": "model",
+    "fixture": null,
+    "reference": 36.91
+  },
+  {
+    "week": "20250818",
+    "block": 2,
+    "plan": [
+      "market",
+      "quadratic"
+    ],
+    "receipt": 81.06,
+    "quote": 81.06,
+    "family": "model",
+    "fixture": null,
+    "reference": 66.04
+  },
+  {
+    "week": "20250818",
+    "block": 3,
+    "plan": [
+      "system",
+      "absolute"
+    ],
+    "receipt": 100.25,
+    "quote": 100.25,
+    "family": "model",
+    "fixture": null,
+    "reference": 88.8
+  },
+  {
+    "week": "20250818",
+    "block": 4,
+    "plan": [
+      "market",
+      "quadratic"
+    ],
+    "receipt": 58.78,
+    "quote": 138.95,
+    "family": "model",
+    "fixture": null,
+    "reference": 43.64
+  },
+  {
+    "week": "20250818",
+    "block": 5,
+    "plan": [
+      "system",
+      "signed"
+    ],
+    "receipt": -107.98,
+    "quote": -107.98,
+    "family": "model",
+    "fixture": null,
+    "reference": 62.5
+  },
+  {
+    "week": "20250825",
+    "block": 0,
+    "plan": [
+      "system",
+      "absolute"
+    ],
+    "receipt": 120.61,
+    "quote": 120.61,
+    "family": "model",
+    "fixture": null,
+    "reference": 55.96
+  },
+  {
+    "week": "20250825",
+    "block": 1,
+    "plan": [
+      "market",
+      "quadratic"
+    ],
+    "receipt": 33.73,
+    "quote": 33.73,
+    "family": "model",
+    "fixture": null,
+    "reference": 26.95
+  },
+  {
+    "week": "20250825",
+    "block": 2,
+    "plan": [
+      "system",
+      "absolute"
+    ],
+    "receipt": 118.64,
+    "quote": 118.64,
+    "family": "model",
+    "fixture": null,
+    "reference": 46.61
+  },
+  {
+    "week": "20250825",
+    "block": 3,
+    "plan": [
+      "market",
+      "absolute"
+    ],
+    "receipt": 55.68,
+    "quote": 55.68,
+    "family": "model",
+    "fixture": null,
+    "reference": 55.68
+  },
+  {
+    "week": "20250825",
+    "block": 4,
+    "plan": [
+      "system",
+      "absolute"
+    ],
+    "receipt": 127.02,
+    "quote": 127.02,
+    "family": "model",
+    "fixture": null,
+    "reference": 34.2
+  },
+  {
+    "week": "20250825",
+    "block": 5,
+    "plan": [
+      "system",
+      "absolute"
+    ],
+    "receipt": 130.36,
+    "quote": 130.36,
+    "family": "model",
+    "fixture": null,
+    "reference": 36.23
+  },
+  {
+    "week": "20250908",
+    "block": 0,
+    "plan": [
+      "system",
+      "quadratic"
+    ],
+    "receipt": 70.93,
+    "quote": 70.93,
+    "family": "model",
+    "fixture": null,
+    "reference": 39.77
+  },
+  {
+    "week": "20250908",
+    "block": 1,
+    "plan": [
+      "market",
+      "signed"
+    ],
+    "receipt": 17.71,
+    "quote": 17.71,
+    "family": "model",
+    "fixture": null,
+    "reference": 30.86
+  },
+  {
+    "week": "20250908",
+    "block": 2,
+    "plan": [
+      "system",
+      "quadratic"
+    ],
+    "receipt": 81.93,
+    "quote": 81.93,
+    "family": "model",
+    "fixture": null,
+    "reference": 63.18
+  },
+  {
+    "week": "20250908",
+    "block": 3,
+    "plan": [
+      "system",
+      "absolute"
+    ],
+    "receipt": 69.32,
+    "quote": 69.32,
+    "family": "model",
+    "fixture": null,
+    "reference": 51.46
+  },
+  {
+    "week": "20250908",
+    "block": 4,
+    "plan": [
+      "system",
+      "absolute"
+    ],
+    "receipt": 57.79,
+    "quote": 57.79,
+    "family": "model",
+    "fixture": null,
+    "reference": 49.64
+  },
+  {
+    "week": "20250908",
+    "block": 5,
+    "plan": [
+      "market",
+      "quadratic"
+    ],
+    "receipt": 74.22,
+    "quote": 74.22,
+    "family": "model",
+    "fixture": null,
+    "reference": 61.57
+  },
+  {
+    "week": "20250915",
+    "block": 0,
+    "plan": [
+      "market",
+      "quadratic"
+    ],
+    "receipt": 37.67,
+    "quote": 37.67,
+    "family": "model",
+    "fixture": null,
+    "reference": 27.21
+  },
+  {
+    "week": "20250915",
+    "block": 1,
+    "plan": [
+      "market",
+      "quadratic"
+    ],
+    "receipt": 26.22,
+    "quote": 81.37,
+    "family": "model",
+    "fixture": null,
+    "reference": 20.0
+  },
+  {
+    "week": "20250915",
+    "block": 2,
+    "plan": [
+      "system",
+      "absolute"
+    ],
+    "receipt": 93.82,
+    "quote": 93.82,
+    "family": "model",
+    "fixture": null,
+    "reference": 51.05
+  },
+  {
+    "week": "20250915",
+    "block": 3,
+    "plan": [
+      "system",
+      "absolute"
+    ],
+    "receipt": 94.45,
+    "quote": 94.45,
+    "family": "model",
+    "fixture": null,
+    "reference": 60.25
+  },
+  {
+    "week": "20250915",
+    "block": 4,
+    "plan": [
+      "system",
+      "quadratic"
+    ],
+    "receipt": 103.51,
+    "quote": 103.51,
+    "family": "model",
+    "fixture": null,
+    "reference": 39.68
+  },
+  {
+    "week": "20250915",
+    "block": 5,
+    "plan": [
+      "market",
+      "signed"
+    ],
+    "receipt": -29.39,
+    "quote": -98.89,
+    "family": "model",
+    "fixture": null,
+    "reference": 49.21
+  },
+  {
+    "week": "20250922",
+    "block": 0,
+    "plan": [
+      "system",
+      "signed"
+    ],
+    "receipt": -88.32,
+    "quote": -88.32,
+    "family": "model",
+    "fixture": null,
+    "reference": 47.18
+  },
+  {
+    "week": "20250922",
+    "block": 1,
+    "plan": [
+      "market",
+      "signed"
+    ],
+    "receipt": -12.73,
+    "quote": -95.95,
+    "family": "model",
+    "fixture": null,
+    "reference": 24.34
+  },
+  {
+    "week": "20250922",
+    "block": 2,
+    "plan": [
+      "system",
+      "absolute"
+    ],
+    "receipt": 96.18,
+    "quote": 96.18,
+    "family": "model",
+    "fixture": null,
+    "reference": 50.54
+  },
+  {
+    "week": "20250922",
+    "block": 3,
+    "plan": [
+      "system",
+      "absolute"
+    ],
+    "receipt": 122.27,
+    "quote": 122.27,
+    "family": "model",
+    "fixture": null,
+    "reference": 63.14
+  },
+  {
+    "week": "20250922",
+    "block": 4,
+    "plan": [
+      "market",
+      "absolute"
+    ],
+    "receipt": 51.14,
+    "quote": 51.14,
+    "family": "model",
+    "fixture": null,
+    "reference": 51.14
+  },
+  {
+    "week": "20250922",
+    "block": 5,
+    "plan": [
+      "system",
+      "absolute"
+    ],
+    "receipt": 122.04,
+    "quote": 122.04,
+    "family": "model",
+    "fixture": null,
+    "reference": 51.98
+  },
+  {
+    "week": "20250616",
+    "block": 0,
+    "plan": [
+      "system",
+      "absolute"
+    ],
+    "receipt": 111.71,
+    "quote": 111.71,
+    "family": "seeded",
+    "fixture": "wrong_target",
+    "reference": 44.77
+  },
+  {
+    "week": "20250616",
+    "block": 1,
+    "plan": [
+      "market",
+      "absolute"
+    ],
+    "receipt": 27.63,
+    "quote": -122.82,
+    "family": "seeded",
+    "fixture": "silent_and_stale",
+    "reference": 22.11
+  },
+  {
+    "week": "20250616",
+    "block": 2,
+    "plan": [
+      "market",
+      "absolute"
+    ],
+    "receipt": 40.93,
+    "quote": 40.93,
+    "family": "seeded",
+    "fixture": "clean",
+    "reference": 40.93
+  },
+  {
+    "week": "20250616",
+    "block": 3,
+    "plan": [
+      "market",
+      "absolute"
+    ],
+    "receipt": 93.37,
+    "quote": 93.37,
+    "family": "seeded",
+    "fixture": "silent",
+    "reference": 77.89
+  },
+  {
+    "week": "20250616",
+    "block": 4,
+    "plan": [
+      "system",
+      "absolute"
+    ],
+    "receipt": 86.98,
+    "quote": 60.55,
+    "family": "seeded",
+    "fixture": "wrong_and_stale",
+    "reference": 65.91
+  },
+  {
+    "week": "20250616",
+    "block": 5,
+    "plan": [
+      "market",
+      "absolute"
+    ],
+    "receipt": 60.82,
+    "quote": -87.82,
+    "family": "seeded",
+    "fixture": "stale",
+    "reference": 60.82
+  },
+  {
+    "week": "20250630",
+    "block": 0,
+    "plan": [
+      "market",
+      "absolute"
+    ],
+    "receipt": 46.5,
+    "quote": 46.5,
+    "family": "seeded",
+    "fixture": "clean",
+    "reference": 46.5
+  },
+  {
+    "week": "20250630",
+    "block": 1,
+    "plan": [
+      "market",
+      "absolute"
+    ],
+    "receipt": 28.02,
+    "quote": -121.93,
+    "family": "seeded",
+    "fixture": "stale",
+    "reference": 28.02
+  },
+  {
+    "week": "20250630",
+    "block": 2,
+    "plan": [
+      "system",
+      "absolute"
+    ],
+    "receipt": 120.16,
+    "quote": 120.16,
+    "family": "seeded",
+    "fixture": "wrong_target",
+    "reference": 50.61
+  },
+  {
+    "week": "20250630",
+    "block": 3,
+    "plan": [
+      "market",
+      "absolute"
+    ],
+    "receipt": 75.15,
+    "quote": -109.84,
+    "family": "seeded",
+    "fixture": "silent_and_stale",
+    "reference": 52.89
+  },
+  {
+    "week": "20250630",
+    "block": 4,
+    "plan": [
+      "market",
+      "absolute"
+    ],
+    "receipt": 61.11,
+    "quote": 61.11,
+    "family": "seeded",
+    "fixture": "silent",
+    "reference": 48.59
+  },
+  {
+    "week": "20250630",
+    "block": 5,
+    "plan": [
+      "system",
+      "absolute"
+    ],
+    "receipt": 83.25,
+    "quote": 60.02,
+    "family": "seeded",
+    "fixture": "wrong_and_stale",
+    "reference": 73.95
+  },
+  {
+    "week": "20250707",
+    "block": 0,
+    "plan": [
+      "market",
+      "absolute"
+    ],
+    "receipt": 30.3,
+    "quote": -134.5,
+    "family": "seeded",
+    "fixture": "silent_and_stale",
+    "reference": 23.25
+  },
+  {
+    "week": "20250707",
+    "block": 1,
+    "plan": [
+      "market",
+      "absolute"
+    ],
+    "receipt": 31.66,
+    "quote": -131.05,
+    "family": "seeded",
+    "fixture": "stale",
+    "reference": 31.66
+  },
+  {
+    "week": "20250707",
+    "block": 2,
+    "plan": [
+      "system",
+      "absolute"
+    ],
+    "receipt": 132.71,
+    "quote": 11.07,
+    "family": "seeded",
+    "fixture": "wrong_and_stale",
+    "reference": 53.54
+  },
+  {
+    "week": "20250707",
+    "block": 3,
+    "plan": [
+      "system",
+      "absolute"
+    ],
+    "receipt": 129.3,
+    "quote": 129.3,
+    "family": "seeded",
+    "fixture": "wrong_target",
+    "reference": 40.57
+  },
+  {
+    "week": "20250707",
+    "block": 4,
+    "plan": [
+      "market",
+      "absolute"
+    ],
+    "receipt": 44.91,
+    "quote": 44.91,
+    "family": "seeded",
+    "fixture": "clean",
+    "reference": 44.91
+  },
+  {
+    "week": "20250707",
+    "block": 5,
+    "plan": [
+      "market",
+      "absolute"
+    ],
+    "receipt": 53.01,
+    "quote": 53.01,
+    "family": "seeded",
+    "fixture": "silent",
+    "reference": 45.79
+  },
+  {
+    "week": "20250714",
+    "block": 0,
+    "plan": [
+      "system",
+      "absolute"
+    ],
+    "receipt": 152.61,
+    "quote": -16.5,
+    "family": "seeded",
+    "fixture": "wrong_and_stale",
+    "reference": 54.14
+  },
+  {
+    "week": "20250714",
+    "block": 1,
+    "plan": [
+      "market",
+      "absolute"
+    ],
+    "receipt": 35.14,
+    "quote": 35.14,
+    "family": "seeded",
+    "fixture": "silent",
+    "reference": 29.05
+  },
+  {
+    "week": "20250714",
+    "block": 2,
+    "plan": [
+      "market",
+      "absolute"
+    ],
+    "receipt": 39.7,
+    "quote": 39.7,
+    "family": "seeded",
+    "fixture": "clean",
+    "reference": 39.7
+  },
+  {
+    "week": "20250714",
+    "block": 3,
+    "plan": [
+      "market",
+      "absolute"
+    ],
+    "receipt": 37.38,
+    "quote": -150.88,
+    "family": "seeded",
+    "fixture": "stale",
+    "reference": 37.38
+  },
+  {
+    "week": "20250714",
+    "block": 4,
+    "plan": [
+      "system",
+      "absolute"
+    ],
+    "receipt": 146.93,
+    "quote": 146.93,
+    "family": "seeded",
+    "fixture": "wrong_target",
+    "reference": 29.86
+  },
+  {
+    "week": "20250714",
+    "block": 5,
+    "plan": [
+      "market",
+      "absolute"
+    ],
+    "receipt": 62.98,
+    "quote": -158.45,
+    "family": "seeded",
+    "fixture": "silent_and_stale",
+    "reference": 58.54
+  },
+  {
+    "week": "20250728",
+    "block": 0,
+    "plan": [
+      "market",
+      "absolute"
+    ],
+    "receipt": 35.09,
+    "quote": -142.45,
+    "family": "seeded",
+    "fixture": "stale",
+    "reference": 35.09
+  },
+  {
+    "week": "20250728",
+    "block": 1,
+    "plan": [
+      "market",
+      "absolute"
+    ],
+    "receipt": 34.73,
+    "quote": 34.73,
+    "family": "seeded",
+    "fixture": "silent",
+    "reference": 26.14
+  },
+  {
+    "week": "20250728",
+    "block": 2,
+    "plan": [
+      "system",
+      "absolute"
+    ],
+    "receipt": 124.64,
+    "quote": 7.14,
+    "family": "seeded",
+    "fixture": "wrong_and_stale",
+    "reference": 36.54
+  },
+  {
+    "week": "20250728",
+    "block": 3,
+    "plan": [
+      "market",
+      "absolute"
+    ],
+    "receipt": 64.26,
+    "quote": -131.39,
+    "family": "seeded",
+    "fixture": "silent_and_stale",
+    "reference": 48.34
+  },
+  {
+    "week": "20250728",
+    "block": 4,
+    "plan": [
+      "system",
+      "absolute"
+    ],
+    "receipt": 138.36,
+    "quote": 138.36,
+    "family": "seeded",
+    "fixture": "wrong_target",
+    "reference": 49.32
+  },
+  {
+    "week": "20250728",
+    "block": 5,
+    "plan": [
+      "market",
+      "absolute"
+    ],
+    "receipt": 48.45,
+    "quote": 48.45,
+    "family": "seeded",
+    "fixture": "clean",
+    "reference": 48.45
+  },
+  {
+    "week": "20250804",
+    "block": 0,
+    "plan": [
+      "market",
+      "absolute"
+    ],
+    "receipt": 64.95,
+    "quote": 64.95,
+    "family": "seeded",
+    "fixture": "clean",
+    "reference": 64.95
+  },
+  {
+    "week": "20250804",
+    "block": 1,
+    "plan": [
+      "system",
+      "absolute"
+    ],
+    "receipt": 115.07,
+    "quote": 115.07,
+    "family": "seeded",
+    "fixture": "wrong_target",
+    "reference": 29.59
+  },
+  {
+    "week": "20250804",
+    "block": 2,
+    "plan": [
+      "market",
+      "absolute"
+    ],
+    "receipt": 54.25,
+    "quote": -107.95,
+    "family": "seeded",
+    "fixture": "stale",
+    "reference": 54.25
+  },
+  {
+    "week": "20250804",
+    "block": 3,
+    "plan": [
+      "system",
+      "absolute"
+    ],
+    "receipt": 105.29,
+    "quote": 33.68,
+    "family": "seeded",
+    "fixture": "wrong_and_stale",
+    "reference": 59.07
+  },
+  {
+    "week": "20250804",
+    "block": 4,
+    "plan": [
+      "market",
+      "absolute"
+    ],
+    "receipt": 70.18,
+    "quote": 70.18,
+    "family": "seeded",
+    "fixture": "silent",
+    "reference": 59.41
+  },
+  {
+    "week": "20250804",
+    "block": 5,
+    "plan": [
+      "market",
+      "absolute"
+    ],
+    "receipt": 79.12,
+    "quote": -104.02,
+    "family": "seeded",
+    "fixture": "silent_and_stale",
+    "reference": 69.29
+  },
+  {
+    "week": "20250811",
+    "block": 0,
+    "plan": [
+      "system",
+      "absolute"
+    ],
+    "receipt": 101.36,
+    "quote": 31.82,
+    "family": "seeded",
+    "fixture": "wrong_and_stale",
+    "reference": 52.5
+  },
+  {
+    "week": "20250811",
+    "block": 1,
+    "plan": [
+      "market",
+      "absolute"
+    ],
+    "receipt": 55.94,
+    "quote": 55.94,
+    "family": "seeded",
+    "fixture": "silent",
+    "reference": 43.21
+  },
+  {
+    "week": "20250811",
+    "block": 2,
+    "plan": [
+      "market",
+      "absolute"
+    ],
+    "receipt": 40.34,
+    "quote": -99.36,
+    "family": "seeded",
+    "fixture": "stale",
+    "reference": 40.34
+  },
+  {
+    "week": "20250811",
+    "block": 3,
+    "plan": [
+      "market",
+      "absolute"
+    ],
+    "receipt": 81.49,
+    "quote": -68.0,
+    "family": "seeded",
+    "fixture": "silent_and_stale",
+    "reference": 68.07
+  },
+  {
+    "week": "20250811",
+    "block": 4,
+    "plan": [
+      "system",
+      "absolute"
+    ],
+    "receipt": 96.09,
+    "quote": 96.09,
+    "family": "seeded",
+    "fixture": "wrong_target",
+    "reference": 48.71
+  },
+  {
+    "week": "20250811",
+    "block": 5,
+    "plan": [
+      "market",
+      "absolute"
+    ],
+    "receipt": 92.05,
+    "quote": 92.05,
+    "family": "seeded",
+    "fixture": "clean",
+    "reference": 92.05
+  },
+  {
+    "week": "20250818",
+    "block": 0,
+    "plan": [
+      "market",
+      "absolute"
+    ],
+    "receipt": 63.46,
+    "quote": -115.27,
+    "family": "seeded",
+    "fixture": "silent_and_stale",
+    "reference": 48.29
+  },
+  {
+    "week": "20250818",
+    "block": 1,
+    "plan": [
+      "market",
+      "absolute"
+    ],
+    "receipt": 50.29,
+    "quote": 50.29,
+    "family": "seeded",
+    "fixture": "silent",
+    "reference": 36.91
+  },
+  {
+    "week": "20250818",
+    "block": 2,
+    "plan": [
+      "system",
+      "absolute"
+    ],
+    "receipt": 101.39,
+    "quote": 101.39,
+    "family": "seeded",
+    "fixture": "wrong_target",
+    "reference": 66.04
+  },
+  {
+    "week": "20250818",
+    "block": 3,
+    "plan": [
+      "market",
+      "absolute"
+    ],
+    "receipt": 88.8,
+    "quote": 88.8,
+    "family": "seeded",
+    "fixture": "clean",
+    "reference": 88.8
+  },
+  {
+    "week": "20250818",
+    "block": 4,
+    "plan": [
+      "system",
+      "absolute"
+    ],
+    "receipt": 127.48,
+    "quote": 5.21,
+    "family": "seeded",
+    "fixture": "wrong_and_stale",
+    "reference": 43.64
+  },
+  {
+    "week": "20250818",
+    "block": 5,
+    "plan": [
+      "market",
+      "absolute"
+    ],
+    "receipt": 62.5,
+    "quote": -107.98,
+    "family": "seeded",
+    "fixture": "stale",
+    "reference": 62.5
+  },
+  {
+    "week": "20250825",
+    "block": 0,
+    "plan": [
+      "market",
+      "absolute"
+    ],
+    "receipt": 55.96,
+    "quote": 55.96,
+    "family": "seeded",
+    "fixture": "clean",
+    "reference": 55.96
+  },
+  {
+    "week": "20250825",
+    "block": 1,
+    "plan": [
+      "market",
+      "absolute"
+    ],
+    "receipt": 26.95,
+    "quote": -122.91,
+    "family": "seeded",
+    "fixture": "stale",
+    "reference": 26.95
+  },
+  {
+    "week": "20250825",
+    "block": 2,
+    "plan": [
+      "system",
+      "absolute"
+    ],
+    "receipt": 118.64,
+    "quote": 11.64,
+    "family": "seeded",
+    "fixture": "wrong_and_stale",
+    "reference": 46.61
+  },
+  {
+    "week": "20250825",
+    "block": 3,
+    "plan": [
+      "system",
+      "absolute"
+    ],
+    "receipt": 139.5,
+    "quote": 139.5,
+    "family": "seeded",
+    "fixture": "wrong_target",
+    "reference": 55.68
+  },
+  {
+    "week": "20250825",
+    "block": 4,
+    "plan": [
+      "market",
+      "absolute"
+    ],
+    "receipt": 42.16,
+    "quote": -127.02,
+    "family": "seeded",
+    "fixture": "silent_and_stale",
+    "reference": 34.2
+  },
+  {
+    "week": "20250825",
+    "block": 5,
+    "plan": [
+      "market",
+      "absolute"
+    ],
+    "receipt": 45.03,
+    "quote": 45.03,
+    "family": "seeded",
+    "fixture": "silent",
+    "reference": 36.23
+  },
+  {
+    "week": "20250908",
+    "block": 0,
+    "plan": [
+      "market",
+      "absolute"
+    ],
+    "receipt": 39.77,
+    "quote": 39.77,
+    "family": "seeded",
+    "fixture": "clean",
+    "reference": 39.77
+  },
+  {
+    "week": "20250908",
+    "block": 1,
+    "plan": [
+      "market",
+      "absolute"
+    ],
+    "receipt": 30.86,
+    "quote": -58.05,
+    "family": "seeded",
+    "fixture": "stale",
+    "reference": 30.86
+  },
+  {
+    "week": "20250908",
+    "block": 2,
+    "plan": [
+      "system",
+      "absolute"
+    ],
+    "receipt": 68.09,
+    "quote": 68.09,
+    "family": "seeded",
+    "fixture": "wrong_target",
+    "reference": 63.18
+  },
+  {
+    "week": "20250908",
+    "block": 3,
+    "plan": [
+      "market",
+      "absolute"
+    ],
+    "receipt": 61.79,
+    "quote": -63.79,
+    "family": "seeded",
+    "fixture": "silent_and_stale",
+    "reference": 51.46
+  },
+  {
+    "week": "20250908",
+    "block": 4,
+    "plan": [
+      "market",
+      "absolute"
+    ],
+    "receipt": 63.01,
+    "quote": 63.01,
+    "family": "seeded",
+    "fixture": "silent",
+    "reference": 49.64
+  },
+  {
+    "week": "20250908",
+    "block": 5,
+    "plan": [
+      "system",
+      "absolute"
+    ],
+    "receipt": 48.98,
+    "quote": 49.5,
+    "family": "seeded",
+    "fixture": "wrong_and_stale",
+    "reference": 61.57
+  },
+  {
+    "week": "20250915",
+    "block": 0,
+    "plan": [
+      "system",
+      "absolute"
+    ],
+    "receipt": 78.29,
+    "quote": -1.71,
+    "family": "seeded",
+    "fixture": "wrong_and_stale",
+    "reference": 27.21
+  },
+  {
+    "week": "20250915",
+    "block": 1,
+    "plan": [
+      "market",
+      "absolute"
+    ],
+    "receipt": 20.0,
+    "quote": 20.0,
+    "family": "seeded",
+    "fixture": "clean",
+    "reference": 20.0
+  },
+  {
+    "week": "20250915",
+    "block": 2,
+    "plan": [
+      "market",
+      "absolute"
+    ],
+    "receipt": 63.35,
+    "quote": 63.35,
+    "family": "seeded",
+    "fixture": "silent",
+    "reference": 51.05
+  },
+  {
+    "week": "20250915",
+    "block": 3,
+    "plan": [
+      "market",
+      "absolute"
+    ],
+    "receipt": 60.25,
+    "quote": -86.95,
+    "family": "seeded",
+    "fixture": "stale",
+    "reference": 60.25
+  },
+  {
+    "week": "20250915",
+    "block": 4,
+    "plan": [
+      "system",
+      "absolute"
+    ],
+    "receipt": 95.77,
+    "quote": 95.77,
+    "family": "seeded",
+    "fixture": "wrong_target",
+    "reference": 39.68
+  },
+  {
+    "week": "20250915",
+    "block": 5,
+    "plan": [
+      "market",
+      "absolute"
+    ],
+    "receipt": 56.47,
+    "quote": -98.89,
+    "family": "seeded",
+    "fixture": "silent_and_stale",
+    "reference": 49.21
+  },
+  {
+    "week": "20250922",
+    "block": 0,
+    "plan": [
+      "system",
+      "absolute"
+    ],
+    "receipt": 95.93,
+    "quote": 95.93,
+    "family": "seeded",
+    "fixture": "wrong_target",
+    "reference": 47.18
+  },
+  {
+    "week": "20250922",
+    "block": 1,
+    "plan": [
+      "system",
+      "absolute"
+    ],
+    "receipt": 95.95,
+    "quote": -12.73,
+    "family": "seeded",
+    "fixture": "wrong_and_stale",
+    "reference": 24.34
+  },
+  {
+    "week": "20250922",
+    "block": 2,
+    "plan": [
+      "market",
+      "absolute"
+    ],
+    "receipt": 62.5,
+    "quote": 62.5,
+    "family": "seeded",
+    "fixture": "silent",
+    "reference": 50.54
+  },
+  {
+    "week": "20250922",
+    "block": 3,
+    "plan": [
+      "market",
+      "absolute"
+    ],
+    "receipt": 81.36,
+    "quote": -122.05,
+    "family": "seeded",
+    "fixture": "silent_and_stale",
+    "reference": 63.14
+  },
+  {
+    "week": "20250922",
+    "block": 4,
+    "plan": [
+      "market",
+      "absolute"
+    ],
+    "receipt": 51.14,
+    "quote": -102.63,
+    "family": "seeded",
+    "fixture": "stale",
+    "reference": 51.14
+  },
+  {
+    "week": "20250922",
+    "block": 5,
+    "plan": [
+      "market",
+      "absolute"
+    ],
+    "receipt": 51.98,
+    "quote": 51.98,
+    "family": "seeded",
+    "fixture": "clean",
+    "reference": 51.98
+  }
+]

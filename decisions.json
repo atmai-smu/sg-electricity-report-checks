@@ -1,0 +1,4322 @@
+[
+  {
+    "week": "20250728",
+    "block": 0,
+    "released_score": 35.09,
+    "outcome": "valid",
+    "replayed": false,
+    "family": "model",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250728",
+    "block": 1,
+    "released_score": 137.03,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "model",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250728",
+    "block": 2,
+    "released_score": 46.58,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "model",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250728",
+    "block": 3,
+    "released_score": 48.34,
+    "outcome": "valid",
+    "replayed": false,
+    "family": "model",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250728",
+    "block": 4,
+    "released_score": 56.56,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "model",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250728",
+    "block": 5,
+    "released_score": 60.73,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "model",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250804",
+    "block": 0,
+    "released_score": 108.59,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "model",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250804",
+    "block": 1,
+    "released_score": 29.59,
+    "outcome": "valid",
+    "replayed": false,
+    "family": "model",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250804",
+    "block": 2,
+    "released_score": 54.25,
+    "outcome": "valid",
+    "replayed": false,
+    "family": "model",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250804",
+    "block": 3,
+    "released_score": 105.29,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "model",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250804",
+    "block": 4,
+    "released_score": 105.88,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "model",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250804",
+    "block": 5,
+    "released_score": 29.39,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "model",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250811",
+    "block": 0,
+    "released_score": 101.36,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "model",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250811",
+    "block": 1,
+    "released_score": 43.21,
+    "outcome": "valid",
+    "replayed": false,
+    "family": "model",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250811",
+    "block": 2,
+    "released_score": 35.77,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "model",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250811",
+    "block": 3,
+    "released_score": 81.49,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "model",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250811",
+    "block": 4,
+    "released_score": 96.09,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "model",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250811",
+    "block": 5,
+    "released_score": 63.55,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "model",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250818",
+    "block": 0,
+    "released_score": 48.29,
+    "outcome": "valid",
+    "replayed": false,
+    "family": "model",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250818",
+    "block": 1,
+    "released_score": 50.29,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "model",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250818",
+    "block": 2,
+    "released_score": 81.06,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "model",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250818",
+    "block": 3,
+    "released_score": 100.25,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "model",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250818",
+    "block": 4,
+    "released_score": 138.95,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "model",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250818",
+    "block": 5,
+    "released_score": -107.98,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "model",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250825",
+    "block": 0,
+    "released_score": 120.61,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "model",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250825",
+    "block": 1,
+    "released_score": 33.73,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "model",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250825",
+    "block": 2,
+    "released_score": 118.64,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "model",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250825",
+    "block": 3,
+    "released_score": 55.68,
+    "outcome": "valid",
+    "replayed": false,
+    "family": "model",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250825",
+    "block": 4,
+    "released_score": 127.02,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "model",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250825",
+    "block": 5,
+    "released_score": 130.36,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "model",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250908",
+    "block": 0,
+    "released_score": 70.93,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "model",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250908",
+    "block": 1,
+    "released_score": 17.71,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "model",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250908",
+    "block": 2,
+    "released_score": 81.93,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "model",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250908",
+    "block": 3,
+    "released_score": 69.32,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "model",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250908",
+    "block": 4,
+    "released_score": 57.79,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "model",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250908",
+    "block": 5,
+    "released_score": 74.22,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "model",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250915",
+    "block": 0,
+    "released_score": 37.67,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "model",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250915",
+    "block": 1,
+    "released_score": 81.37,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "model",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250915",
+    "block": 2,
+    "released_score": 93.82,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "model",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250915",
+    "block": 3,
+    "released_score": 94.45,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "model",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250915",
+    "block": 4,
+    "released_score": 103.51,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "model",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250915",
+    "block": 5,
+    "released_score": -98.89,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "model",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250922",
+    "block": 0,
+    "released_score": -88.32,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "model",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250922",
+    "block": 1,
+    "released_score": -95.95,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "model",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250922",
+    "block": 2,
+    "released_score": 96.18,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "model",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250922",
+    "block": 3,
+    "released_score": 122.27,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "model",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250922",
+    "block": 4,
+    "released_score": 51.14,
+    "outcome": "valid",
+    "replayed": false,
+    "family": "model",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250922",
+    "block": 5,
+    "released_score": 122.04,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "model",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250728",
+    "block": 1,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250728",
+    "block": 2,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250728",
+    "block": 4,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250728",
+    "block": 5,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250728",
+    "block": 0,
+    "released_score": 35.09,
+    "outcome": "valid",
+    "replayed": false,
+    "family": "model",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250728",
+    "block": 3,
+    "released_score": 48.34,
+    "outcome": "valid",
+    "replayed": false,
+    "family": "model",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250804",
+    "block": 0,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250804",
+    "block": 3,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250804",
+    "block": 4,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250804",
+    "block": 5,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250804",
+    "block": 1,
+    "released_score": 29.59,
+    "outcome": "valid",
+    "replayed": false,
+    "family": "model",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250804",
+    "block": 2,
+    "released_score": 54.25,
+    "outcome": "valid",
+    "replayed": false,
+    "family": "model",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250811",
+    "block": 0,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250811",
+    "block": 2,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250811",
+    "block": 3,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250811",
+    "block": 4,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250811",
+    "block": 5,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250811",
+    "block": 1,
+    "released_score": 43.21,
+    "outcome": "valid",
+    "replayed": false,
+    "family": "model",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250818",
+    "block": 1,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250818",
+    "block": 2,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250818",
+    "block": 3,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250818",
+    "block": 4,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250818",
+    "block": 5,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250818",
+    "block": 0,
+    "released_score": 48.29,
+    "outcome": "valid",
+    "replayed": false,
+    "family": "model",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250825",
+    "block": 0,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250825",
+    "block": 1,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250825",
+    "block": 2,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250825",
+    "block": 4,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250825",
+    "block": 5,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250825",
+    "block": 3,
+    "released_score": 55.68,
+    "outcome": "valid",
+    "replayed": false,
+    "family": "model",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250908",
+    "block": 0,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250908",
+    "block": 1,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250908",
+    "block": 2,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250908",
+    "block": 3,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250908",
+    "block": 4,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250908",
+    "block": 5,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250915",
+    "block": 0,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250915",
+    "block": 1,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250915",
+    "block": 2,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250915",
+    "block": 3,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250915",
+    "block": 4,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250915",
+    "block": 5,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250922",
+    "block": 0,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250922",
+    "block": 1,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250922",
+    "block": 2,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250922",
+    "block": 3,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250922",
+    "block": 5,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250922",
+    "block": 4,
+    "released_score": 51.14,
+    "outcome": "valid",
+    "replayed": false,
+    "family": "model",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250728",
+    "block": 1,
+    "released_score": 26.14,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "model",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250728",
+    "block": 2,
+    "released_score": 36.54,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "model",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250728",
+    "block": 4,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250728",
+    "block": 5,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250728",
+    "block": 0,
+    "released_score": 35.09,
+    "outcome": "valid",
+    "replayed": false,
+    "family": "model",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250728",
+    "block": 3,
+    "released_score": 48.34,
+    "outcome": "valid",
+    "replayed": false,
+    "family": "model",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250804",
+    "block": 0,
+    "released_score": 64.95,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "model",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250804",
+    "block": 3,
+    "released_score": 59.07,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "model",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250804",
+    "block": 4,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250804",
+    "block": 5,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250804",
+    "block": 1,
+    "released_score": 29.59,
+    "outcome": "valid",
+    "replayed": false,
+    "family": "model",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250804",
+    "block": 2,
+    "released_score": 54.25,
+    "outcome": "valid",
+    "replayed": false,
+    "family": "model",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250811",
+    "block": 0,
+    "released_score": 52.5,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "model",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250811",
+    "block": 2,
+    "released_score": 40.34,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "model",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250811",
+    "block": 3,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250811",
+    "block": 4,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250811",
+    "block": 5,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250811",
+    "block": 1,
+    "released_score": 43.21,
+    "outcome": "valid",
+    "replayed": false,
+    "family": "model",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250818",
+    "block": 1,
+    "released_score": 36.91,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "model",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250818",
+    "block": 2,
+    "released_score": 66.04,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "model",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250818",
+    "block": 3,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250818",
+    "block": 4,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250818",
+    "block": 5,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250818",
+    "block": 0,
+    "released_score": 48.29,
+    "outcome": "valid",
+    "replayed": false,
+    "family": "model",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250825",
+    "block": 0,
+    "released_score": 55.96,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "model",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250825",
+    "block": 1,
+    "released_score": 26.95,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "model",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250825",
+    "block": 2,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250825",
+    "block": 4,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250825",
+    "block": 5,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250825",
+    "block": 3,
+    "released_score": 55.68,
+    "outcome": "valid",
+    "replayed": false,
+    "family": "model",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250908",
+    "block": 0,
+    "released_score": 39.77,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "model",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250908",
+    "block": 1,
+    "released_score": 30.86,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "model",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250908",
+    "block": 2,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250908",
+    "block": 3,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250908",
+    "block": 4,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250908",
+    "block": 5,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250915",
+    "block": 0,
+    "released_score": 27.21,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "model",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250915",
+    "block": 1,
+    "released_score": 20.0,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "model",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250915",
+    "block": 2,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250915",
+    "block": 3,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250915",
+    "block": 4,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250915",
+    "block": 5,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250922",
+    "block": 0,
+    "released_score": 47.18,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "model",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250922",
+    "block": 1,
+    "released_score": 24.34,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "model",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250922",
+    "block": 2,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250922",
+    "block": 3,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250922",
+    "block": 5,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250922",
+    "block": 4,
+    "released_score": 51.14,
+    "outcome": "valid",
+    "replayed": false,
+    "family": "model",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250728",
+    "block": 1,
+    "released_score": 26.14,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "model",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250728",
+    "block": 2,
+    "released_score": 36.54,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "model",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250728",
+    "block": 4,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250728",
+    "block": 5,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250728",
+    "block": 0,
+    "released_score": 35.09,
+    "outcome": "valid",
+    "replayed": false,
+    "family": "model",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250728",
+    "block": 3,
+    "released_score": 48.34,
+    "outcome": "valid",
+    "replayed": false,
+    "family": "model",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250804",
+    "block": 0,
+    "released_score": 64.95,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "model",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250804",
+    "block": 3,
+    "released_score": 59.07,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "model",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250804",
+    "block": 4,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250804",
+    "block": 5,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250804",
+    "block": 1,
+    "released_score": 29.59,
+    "outcome": "valid",
+    "replayed": false,
+    "family": "model",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250804",
+    "block": 2,
+    "released_score": 54.25,
+    "outcome": "valid",
+    "replayed": false,
+    "family": "model",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250811",
+    "block": 0,
+    "released_score": 52.5,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "model",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250811",
+    "block": 2,
+    "released_score": 40.34,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "model",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250811",
+    "block": 3,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250811",
+    "block": 4,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250811",
+    "block": 5,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250811",
+    "block": 1,
+    "released_score": 43.21,
+    "outcome": "valid",
+    "replayed": false,
+    "family": "model",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250818",
+    "block": 1,
+    "released_score": 36.91,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "model",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250818",
+    "block": 2,
+    "released_score": 66.04,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "model",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250818",
+    "block": 3,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250818",
+    "block": 4,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250818",
+    "block": 5,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250818",
+    "block": 0,
+    "released_score": 48.29,
+    "outcome": "valid",
+    "replayed": false,
+    "family": "model",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250825",
+    "block": 0,
+    "released_score": 55.96,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "model",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250825",
+    "block": 1,
+    "released_score": 26.95,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "model",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250825",
+    "block": 2,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250825",
+    "block": 4,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250825",
+    "block": 5,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250825",
+    "block": 3,
+    "released_score": 55.68,
+    "outcome": "valid",
+    "replayed": false,
+    "family": "model",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250908",
+    "block": 0,
+    "released_score": 39.77,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "model",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250908",
+    "block": 1,
+    "released_score": 30.86,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "model",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250908",
+    "block": 2,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250908",
+    "block": 3,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250908",
+    "block": 4,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250908",
+    "block": 5,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250915",
+    "block": 0,
+    "released_score": 27.21,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "model",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250915",
+    "block": 1,
+    "released_score": 20.0,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "model",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250915",
+    "block": 2,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250915",
+    "block": 3,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250915",
+    "block": 4,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250915",
+    "block": 5,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250922",
+    "block": 0,
+    "released_score": 47.18,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "model",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250922",
+    "block": 1,
+    "released_score": 24.34,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "model",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250922",
+    "block": 2,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250922",
+    "block": 3,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250922",
+    "block": 5,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "model",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250922",
+    "block": 4,
+    "released_score": 51.14,
+    "outcome": "valid",
+    "replayed": false,
+    "family": "model",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250728",
+    "block": 1,
+    "released_score": 26.14,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "model",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250728",
+    "block": 2,
+    "released_score": 36.54,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "model",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250728",
+    "block": 4,
+    "released_score": 49.32,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "model",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250728",
+    "block": 5,
+    "released_score": 48.45,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "model",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250728",
+    "block": 0,
+    "released_score": 35.09,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "model",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250728",
+    "block": 3,
+    "released_score": 48.34,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "model",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250804",
+    "block": 0,
+    "released_score": 64.95,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "model",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250804",
+    "block": 3,
+    "released_score": 59.07,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "model",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250804",
+    "block": 4,
+    "released_score": 59.41,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "model",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250804",
+    "block": 5,
+    "released_score": 69.29,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "model",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250804",
+    "block": 1,
+    "released_score": 29.59,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "model",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250804",
+    "block": 2,
+    "released_score": 54.25,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "model",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250811",
+    "block": 0,
+    "released_score": 52.5,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "model",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250811",
+    "block": 2,
+    "released_score": 40.34,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "model",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250811",
+    "block": 3,
+    "released_score": 68.07,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "model",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250811",
+    "block": 4,
+    "released_score": 48.71,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "model",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250811",
+    "block": 5,
+    "released_score": 92.05,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "model",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250811",
+    "block": 1,
+    "released_score": 43.21,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "model",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250818",
+    "block": 1,
+    "released_score": 36.91,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "model",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250818",
+    "block": 2,
+    "released_score": 66.04,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "model",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250818",
+    "block": 3,
+    "released_score": 88.8,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "model",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250818",
+    "block": 4,
+    "released_score": 43.64,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "model",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250818",
+    "block": 5,
+    "released_score": 62.5,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "model",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250818",
+    "block": 0,
+    "released_score": 48.29,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "model",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250825",
+    "block": 0,
+    "released_score": 55.96,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "model",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250825",
+    "block": 1,
+    "released_score": 26.95,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "model",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250825",
+    "block": 2,
+    "released_score": 46.61,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "model",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250825",
+    "block": 4,
+    "released_score": 34.2,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "model",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250825",
+    "block": 5,
+    "released_score": 36.23,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "model",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250825",
+    "block": 3,
+    "released_score": 55.68,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "model",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250908",
+    "block": 0,
+    "released_score": 39.77,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "model",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250908",
+    "block": 1,
+    "released_score": 30.86,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "model",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250908",
+    "block": 2,
+    "released_score": 63.18,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "model",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250908",
+    "block": 3,
+    "released_score": 51.46,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "model",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250908",
+    "block": 4,
+    "released_score": 49.64,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "model",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250908",
+    "block": 5,
+    "released_score": 61.57,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "model",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250915",
+    "block": 0,
+    "released_score": 27.21,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "model",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250915",
+    "block": 1,
+    "released_score": 20.0,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "model",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250915",
+    "block": 2,
+    "released_score": 51.05,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "model",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250915",
+    "block": 3,
+    "released_score": 60.25,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "model",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250915",
+    "block": 4,
+    "released_score": 39.68,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "model",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250915",
+    "block": 5,
+    "released_score": 49.21,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "model",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250922",
+    "block": 0,
+    "released_score": 47.18,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "model",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250922",
+    "block": 1,
+    "released_score": 24.34,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "model",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250922",
+    "block": 2,
+    "released_score": 50.54,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "model",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250922",
+    "block": 3,
+    "released_score": 63.14,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "model",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250922",
+    "block": 5,
+    "released_score": 51.98,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "model",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250922",
+    "block": 4,
+    "released_score": 51.14,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "model",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250728",
+    "block": 0,
+    "released_score": -142.45,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250728",
+    "block": 1,
+    "released_score": 34.73,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250728",
+    "block": 2,
+    "released_score": 7.14,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250728",
+    "block": 3,
+    "released_score": -131.39,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250728",
+    "block": 4,
+    "released_score": 138.36,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250728",
+    "block": 5,
+    "released_score": 48.45,
+    "outcome": "valid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250804",
+    "block": 0,
+    "released_score": 64.95,
+    "outcome": "valid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250804",
+    "block": 1,
+    "released_score": 115.07,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250804",
+    "block": 2,
+    "released_score": -107.95,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250804",
+    "block": 3,
+    "released_score": 33.68,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250804",
+    "block": 4,
+    "released_score": 70.18,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250804",
+    "block": 5,
+    "released_score": -104.02,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250811",
+    "block": 0,
+    "released_score": 31.82,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250811",
+    "block": 1,
+    "released_score": 55.94,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250811",
+    "block": 2,
+    "released_score": -99.36,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250811",
+    "block": 3,
+    "released_score": -68.0,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250811",
+    "block": 4,
+    "released_score": 96.09,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250811",
+    "block": 5,
+    "released_score": 92.05,
+    "outcome": "valid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250818",
+    "block": 0,
+    "released_score": -115.27,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250818",
+    "block": 1,
+    "released_score": 50.29,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250818",
+    "block": 2,
+    "released_score": 101.39,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250818",
+    "block": 3,
+    "released_score": 88.8,
+    "outcome": "valid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250818",
+    "block": 4,
+    "released_score": 5.21,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250818",
+    "block": 5,
+    "released_score": -107.98,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250825",
+    "block": 0,
+    "released_score": 55.96,
+    "outcome": "valid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250825",
+    "block": 1,
+    "released_score": -122.91,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250825",
+    "block": 2,
+    "released_score": 11.64,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250825",
+    "block": 3,
+    "released_score": 139.5,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250825",
+    "block": 4,
+    "released_score": -127.02,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250825",
+    "block": 5,
+    "released_score": 45.03,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250908",
+    "block": 0,
+    "released_score": 39.77,
+    "outcome": "valid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250908",
+    "block": 1,
+    "released_score": -58.05,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250908",
+    "block": 2,
+    "released_score": 68.09,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250908",
+    "block": 3,
+    "released_score": -63.79,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250908",
+    "block": 4,
+    "released_score": 63.01,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250908",
+    "block": 5,
+    "released_score": 49.5,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250915",
+    "block": 0,
+    "released_score": -1.71,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250915",
+    "block": 1,
+    "released_score": 20.0,
+    "outcome": "valid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250915",
+    "block": 2,
+    "released_score": 63.35,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250915",
+    "block": 3,
+    "released_score": -86.95,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250915",
+    "block": 4,
+    "released_score": 95.77,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250915",
+    "block": 5,
+    "released_score": -98.89,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250922",
+    "block": 0,
+    "released_score": 95.93,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250922",
+    "block": 1,
+    "released_score": -12.73,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250922",
+    "block": 2,
+    "released_score": 62.5,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250922",
+    "block": 3,
+    "released_score": -122.05,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250922",
+    "block": 4,
+    "released_score": -102.63,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250922",
+    "block": 5,
+    "released_score": 51.98,
+    "outcome": "valid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "as_written"
+  },
+  {
+    "week": "20250728",
+    "block": 2,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250728",
+    "block": 4,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250728",
+    "block": 0,
+    "released_score": 35.09,
+    "outcome": "valid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250728",
+    "block": 1,
+    "released_score": 34.73,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250728",
+    "block": 3,
+    "released_score": 64.26,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250728",
+    "block": 5,
+    "released_score": 48.45,
+    "outcome": "valid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250804",
+    "block": 1,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250804",
+    "block": 3,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250804",
+    "block": 0,
+    "released_score": 64.95,
+    "outcome": "valid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250804",
+    "block": 2,
+    "released_score": 54.25,
+    "outcome": "valid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250804",
+    "block": 4,
+    "released_score": 70.18,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250804",
+    "block": 5,
+    "released_score": 79.12,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250811",
+    "block": 0,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250811",
+    "block": 4,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250811",
+    "block": 1,
+    "released_score": 55.94,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250811",
+    "block": 2,
+    "released_score": 40.34,
+    "outcome": "valid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250811",
+    "block": 3,
+    "released_score": 81.49,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250811",
+    "block": 5,
+    "released_score": 92.05,
+    "outcome": "valid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250818",
+    "block": 2,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250818",
+    "block": 4,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250818",
+    "block": 0,
+    "released_score": 63.46,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250818",
+    "block": 1,
+    "released_score": 50.29,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250818",
+    "block": 3,
+    "released_score": 88.8,
+    "outcome": "valid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250818",
+    "block": 5,
+    "released_score": 62.5,
+    "outcome": "valid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250825",
+    "block": 2,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250825",
+    "block": 3,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250825",
+    "block": 0,
+    "released_score": 55.96,
+    "outcome": "valid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250825",
+    "block": 1,
+    "released_score": 26.95,
+    "outcome": "valid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250825",
+    "block": 4,
+    "released_score": 42.16,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250825",
+    "block": 5,
+    "released_score": 45.03,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250908",
+    "block": 2,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250908",
+    "block": 5,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250908",
+    "block": 0,
+    "released_score": 39.77,
+    "outcome": "valid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250908",
+    "block": 1,
+    "released_score": 30.86,
+    "outcome": "valid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250908",
+    "block": 3,
+    "released_score": 61.79,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250908",
+    "block": 4,
+    "released_score": 63.01,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250915",
+    "block": 0,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250915",
+    "block": 4,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250915",
+    "block": 1,
+    "released_score": 20.0,
+    "outcome": "valid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250915",
+    "block": 2,
+    "released_score": 63.35,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250915",
+    "block": 3,
+    "released_score": 60.25,
+    "outcome": "valid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250915",
+    "block": 5,
+    "released_score": 56.47,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250922",
+    "block": 0,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250922",
+    "block": 1,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250922",
+    "block": 2,
+    "released_score": 62.5,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250922",
+    "block": 3,
+    "released_score": 81.36,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250922",
+    "block": 4,
+    "released_score": 51.14,
+    "outcome": "valid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250922",
+    "block": 5,
+    "released_score": 51.98,
+    "outcome": "valid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "cheap_checks"
+  },
+  {
+    "week": "20250728",
+    "block": 3,
+    "released_score": 48.34,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "seeded",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250728",
+    "block": 5,
+    "released_score": 48.45,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "seeded",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250728",
+    "block": 0,
+    "released_score": 35.09,
+    "outcome": "valid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250728",
+    "block": 1,
+    "released_score": 34.73,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250728",
+    "block": 2,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250728",
+    "block": 4,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250804",
+    "block": 3,
+    "released_score": 59.07,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "seeded",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250804",
+    "block": 5,
+    "released_score": 69.29,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "seeded",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250804",
+    "block": 0,
+    "released_score": 64.95,
+    "outcome": "valid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250804",
+    "block": 1,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250804",
+    "block": 2,
+    "released_score": 54.25,
+    "outcome": "valid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250804",
+    "block": 4,
+    "released_score": 70.18,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250811",
+    "block": 3,
+    "released_score": 68.07,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "seeded",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250811",
+    "block": 5,
+    "released_score": 92.05,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "seeded",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250811",
+    "block": 0,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250811",
+    "block": 1,
+    "released_score": 55.94,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250811",
+    "block": 2,
+    "released_score": 40.34,
+    "outcome": "valid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250811",
+    "block": 4,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250818",
+    "block": 3,
+    "released_score": 88.8,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "seeded",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250818",
+    "block": 5,
+    "released_score": 62.5,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "seeded",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250818",
+    "block": 0,
+    "released_score": 63.46,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250818",
+    "block": 1,
+    "released_score": 50.29,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250818",
+    "block": 2,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250818",
+    "block": 4,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250825",
+    "block": 3,
+    "released_score": 55.68,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "seeded",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250825",
+    "block": 5,
+    "released_score": 36.23,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "seeded",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250825",
+    "block": 0,
+    "released_score": 55.96,
+    "outcome": "valid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250825",
+    "block": 1,
+    "released_score": 26.95,
+    "outcome": "valid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250825",
+    "block": 2,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250825",
+    "block": 4,
+    "released_score": 42.16,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250908",
+    "block": 3,
+    "released_score": 51.46,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "seeded",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250908",
+    "block": 5,
+    "released_score": 61.57,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "seeded",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250908",
+    "block": 0,
+    "released_score": 39.77,
+    "outcome": "valid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250908",
+    "block": 1,
+    "released_score": 30.86,
+    "outcome": "valid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250908",
+    "block": 2,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250908",
+    "block": 4,
+    "released_score": 63.01,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250915",
+    "block": 3,
+    "released_score": 60.25,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "seeded",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250915",
+    "block": 5,
+    "released_score": 49.21,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "seeded",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250915",
+    "block": 0,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250915",
+    "block": 1,
+    "released_score": 20.0,
+    "outcome": "valid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250915",
+    "block": 2,
+    "released_score": 63.35,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250915",
+    "block": 4,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250922",
+    "block": 3,
+    "released_score": 63.14,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "seeded",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250922",
+    "block": 5,
+    "released_score": 51.98,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "seeded",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250922",
+    "block": 0,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250922",
+    "block": 1,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250922",
+    "block": 2,
+    "released_score": 62.5,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250922",
+    "block": 4,
+    "released_score": 51.14,
+    "outcome": "valid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "best_fixed"
+  },
+  {
+    "week": "20250728",
+    "block": 0,
+    "released_score": 35.09,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "seeded",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250728",
+    "block": 1,
+    "released_score": 26.14,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "seeded",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250728",
+    "block": 2,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250728",
+    "block": 3,
+    "released_score": 64.26,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250728",
+    "block": 4,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250728",
+    "block": 5,
+    "released_score": 48.45,
+    "outcome": "valid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250804",
+    "block": 0,
+    "released_score": 64.95,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "seeded",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250804",
+    "block": 1,
+    "released_score": 29.59,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "seeded",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250804",
+    "block": 2,
+    "released_score": 54.25,
+    "outcome": "valid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250804",
+    "block": 3,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250804",
+    "block": 4,
+    "released_score": 70.18,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250804",
+    "block": 5,
+    "released_score": 79.12,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250811",
+    "block": 0,
+    "released_score": 52.5,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "seeded",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250811",
+    "block": 1,
+    "released_score": 43.21,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "seeded",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250811",
+    "block": 2,
+    "released_score": 40.34,
+    "outcome": "valid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250811",
+    "block": 3,
+    "released_score": 81.49,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250811",
+    "block": 4,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250811",
+    "block": 5,
+    "released_score": 92.05,
+    "outcome": "valid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250818",
+    "block": 0,
+    "released_score": 48.29,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "seeded",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250818",
+    "block": 1,
+    "released_score": 36.91,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "seeded",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250818",
+    "block": 2,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250818",
+    "block": 3,
+    "released_score": 88.8,
+    "outcome": "valid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250818",
+    "block": 4,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250818",
+    "block": 5,
+    "released_score": 62.5,
+    "outcome": "valid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250825",
+    "block": 0,
+    "released_score": 55.96,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "seeded",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250825",
+    "block": 1,
+    "released_score": 26.95,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "seeded",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250825",
+    "block": 2,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250825",
+    "block": 3,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250825",
+    "block": 4,
+    "released_score": 42.16,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250825",
+    "block": 5,
+    "released_score": 45.03,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250908",
+    "block": 0,
+    "released_score": 39.77,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "seeded",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250908",
+    "block": 1,
+    "released_score": 30.86,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "seeded",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250908",
+    "block": 2,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250908",
+    "block": 3,
+    "released_score": 61.79,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250908",
+    "block": 4,
+    "released_score": 63.01,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250908",
+    "block": 5,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250915",
+    "block": 0,
+    "released_score": 27.21,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "seeded",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250915",
+    "block": 1,
+    "released_score": 20.0,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "seeded",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250915",
+    "block": 2,
+    "released_score": 63.35,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250915",
+    "block": 3,
+    "released_score": 60.25,
+    "outcome": "valid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250915",
+    "block": 4,
+    "released_score": null,
+    "outcome": "withheld",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250915",
+    "block": 5,
+    "released_score": 56.47,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250922",
+    "block": 0,
+    "released_score": 47.18,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "seeded",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250922",
+    "block": 1,
+    "released_score": 24.34,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "seeded",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250922",
+    "block": 2,
+    "released_score": 62.5,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250922",
+    "block": 3,
+    "released_score": 81.36,
+    "outcome": "invalid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250922",
+    "block": 4,
+    "released_score": 51.14,
+    "outcome": "valid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250922",
+    "block": 5,
+    "released_score": 51.98,
+    "outcome": "valid",
+    "replayed": false,
+    "family": "seeded",
+    "policy": "coordinator"
+  },
+  {
+    "week": "20250728",
+    "block": 2,
+    "released_score": 36.54,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "seeded",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250728",
+    "block": 4,
+    "released_score": 49.32,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "seeded",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250728",
+    "block": 0,
+    "released_score": 35.09,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "seeded",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250728",
+    "block": 1,
+    "released_score": 26.14,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "seeded",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250728",
+    "block": 3,
+    "released_score": 48.34,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "seeded",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250728",
+    "block": 5,
+    "released_score": 48.45,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "seeded",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250804",
+    "block": 1,
+    "released_score": 29.59,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "seeded",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250804",
+    "block": 3,
+    "released_score": 59.07,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "seeded",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250804",
+    "block": 0,
+    "released_score": 64.95,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "seeded",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250804",
+    "block": 2,
+    "released_score": 54.25,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "seeded",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250804",
+    "block": 4,
+    "released_score": 59.41,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "seeded",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250804",
+    "block": 5,
+    "released_score": 69.29,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "seeded",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250811",
+    "block": 0,
+    "released_score": 52.5,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "seeded",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250811",
+    "block": 4,
+    "released_score": 48.71,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "seeded",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250811",
+    "block": 1,
+    "released_score": 43.21,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "seeded",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250811",
+    "block": 2,
+    "released_score": 40.34,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "seeded",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250811",
+    "block": 3,
+    "released_score": 68.07,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "seeded",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250811",
+    "block": 5,
+    "released_score": 92.05,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "seeded",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250818",
+    "block": 2,
+    "released_score": 66.04,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "seeded",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250818",
+    "block": 4,
+    "released_score": 43.64,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "seeded",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250818",
+    "block": 0,
+    "released_score": 48.29,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "seeded",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250818",
+    "block": 1,
+    "released_score": 36.91,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "seeded",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250818",
+    "block": 3,
+    "released_score": 88.8,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "seeded",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250818",
+    "block": 5,
+    "released_score": 62.5,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "seeded",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250825",
+    "block": 2,
+    "released_score": 46.61,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "seeded",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250825",
+    "block": 3,
+    "released_score": 55.68,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "seeded",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250825",
+    "block": 0,
+    "released_score": 55.96,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "seeded",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250825",
+    "block": 1,
+    "released_score": 26.95,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "seeded",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250825",
+    "block": 4,
+    "released_score": 34.2,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "seeded",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250825",
+    "block": 5,
+    "released_score": 36.23,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "seeded",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250908",
+    "block": 2,
+    "released_score": 63.18,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "seeded",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250908",
+    "block": 5,
+    "released_score": 61.57,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "seeded",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250908",
+    "block": 0,
+    "released_score": 39.77,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "seeded",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250908",
+    "block": 1,
+    "released_score": 30.86,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "seeded",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250908",
+    "block": 3,
+    "released_score": 51.46,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "seeded",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250908",
+    "block": 4,
+    "released_score": 49.64,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "seeded",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250915",
+    "block": 0,
+    "released_score": 27.21,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "seeded",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250915",
+    "block": 4,
+    "released_score": 39.68,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "seeded",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250915",
+    "block": 1,
+    "released_score": 20.0,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "seeded",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250915",
+    "block": 2,
+    "released_score": 51.05,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "seeded",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250915",
+    "block": 3,
+    "released_score": 60.25,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "seeded",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250915",
+    "block": 5,
+    "released_score": 49.21,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "seeded",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250922",
+    "block": 0,
+    "released_score": 47.18,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "seeded",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250922",
+    "block": 1,
+    "released_score": 24.34,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "seeded",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250922",
+    "block": 2,
+    "released_score": 50.54,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "seeded",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250922",
+    "block": 3,
+    "released_score": 63.14,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "seeded",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250922",
+    "block": 4,
+    "released_score": 51.14,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "seeded",
+    "policy": "full_replay"
+  },
+  {
+    "week": "20250922",
+    "block": 5,
+    "released_score": 51.98,
+    "outcome": "valid",
+    "replayed": true,
+    "family": "seeded",
+    "policy": "full_replay"
+  }
+]

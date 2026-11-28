@@ -1,0 +1,332 @@
+{
+  "model": {
+    "best_fixed": "plan_first",
+    "calibration_loss": {
+      "plan_first": 9,
+      "quote_first": 13,
+      "large_first": 10,
+      "plan_then_quote": 9,
+      "quote_then_plan": 11,
+      "large_then_plan": 9,
+      "plan_then_large": 9,
+      "blocks_01": 11,
+      "blocks_02": 11,
+      "blocks_03": 14,
+      "blocks_04": 13,
+      "blocks_05": 11,
+      "blocks_12": 9,
+      "blocks_13": 12,
+      "blocks_14": 11,
+      "blocks_15": 9,
+      "blocks_23": 12,
+      "blocks_24": 11,
+      "blocks_25": 9,
+      "blocks_34": 14,
+      "blocks_35": 12,
+      "blocks_45": 11
+    },
+    "fit": [
+      {
+        "(True, False, True)": 0.9416666666666667,
+        "(False, True, False)": 0.3541666666666667,
+        "(True, False, False)": 0.9351851851851851,
+        "(False, False, False)": 0.20238095238095238,
+        "(True, True, False)": 0.8541666666666667
+      },
+      0.7083333333333334
+    ],
+    "sensitivity": [
+      {
+        "cap": 0,
+        "fixed_name": "plan_first",
+        "fixed": {
+          "valid": 8,
+          "invalid": 0,
+          "withheld": 40,
+          "loss": 40,
+          "replays": 0
+        },
+        "coordinator": {
+          "valid": 8,
+          "invalid": 0,
+          "withheld": 40,
+          "loss": 40,
+          "replays": 0
+        }
+      },
+      {
+        "cap": 1,
+        "fixed_name": "plan_first",
+        "fixed": {
+          "valid": 16,
+          "invalid": 0,
+          "withheld": 32,
+          "loss": 32,
+          "replays": 8
+        },
+        "coordinator": {
+          "valid": 16,
+          "invalid": 0,
+          "withheld": 32,
+          "loss": 32,
+          "replays": 8
+        }
+      },
+      {
+        "cap": 2,
+        "fixed_name": "plan_first",
+        "fixed": {
+          "valid": 24,
+          "invalid": 0,
+          "withheld": 24,
+          "loss": 24,
+          "replays": 16
+        },
+        "coordinator": {
+          "valid": 24,
+          "invalid": 0,
+          "withheld": 24,
+          "loss": 24,
+          "replays": 16
+        }
+      },
+      {
+        "cap": 3,
+        "fixed_name": "plan_first",
+        "fixed": {
+          "valid": 32,
+          "invalid": 0,
+          "withheld": 16,
+          "loss": 16,
+          "replays": 24
+        },
+        "coordinator": {
+          "valid": 32,
+          "invalid": 0,
+          "withheld": 16,
+          "loss": 16,
+          "replays": 24
+        }
+      },
+      {
+        "cap": 4,
+        "fixed_name": "plan_first",
+        "fixed": {
+          "valid": 40,
+          "invalid": 0,
+          "withheld": 8,
+          "loss": 8,
+          "replays": 32
+        },
+        "coordinator": {
+          "valid": 40,
+          "invalid": 0,
+          "withheld": 8,
+          "loss": 8,
+          "replays": 32
+        }
+      },
+      {
+        "cap": 5,
+        "fixed_name": "plan_first",
+        "fixed": {
+          "valid": 46,
+          "invalid": 0,
+          "withheld": 2,
+          "loss": 2,
+          "replays": 40
+        },
+        "coordinator": {
+          "valid": 46,
+          "invalid": 0,
+          "withheld": 2,
+          "loss": 2,
+          "replays": 40
+        }
+      },
+      {
+        "cap": 6,
+        "fixed_name": "plan_first",
+        "fixed": {
+          "valid": 48,
+          "invalid": 0,
+          "withheld": 0,
+          "loss": 0,
+          "replays": 48
+        },
+        "coordinator": {
+          "valid": 48,
+          "invalid": 0,
+          "withheld": 0,
+          "loss": 0,
+          "replays": 48
+        }
+      }
+    ]
+  },
+  "seeded": {
+    "best_fixed": "blocks_35",
+    "calibration_loss": {
+      "plan_first": 16,
+      "quote_first": 16,
+      "large_first": 16,
+      "plan_then_quote": 16,
+      "quote_then_plan": 16,
+      "large_then_plan": 16,
+      "plan_then_large": 16,
+      "blocks_01": 16,
+      "blocks_02": 18,
+      "blocks_03": 15,
+      "blocks_04": 16,
+      "blocks_05": 15,
+      "blocks_12": 18,
+      "blocks_13": 15,
+      "blocks_14": 16,
+      "blocks_15": 15,
+      "blocks_23": 17,
+      "blocks_24": 18,
+      "blocks_25": 17,
+      "blocks_34": 15,
+      "blocks_35": 14,
+      "blocks_45": 15
+    },
+    "fit": [
+      {
+        "(True, False, True)": 1.0,
+        "(False, True, False)": 1.0,
+        "(False, False, False)": 1.0,
+        "(True, True, False)": 1.0,
+        "(True, True, True)": 1.0
+      },
+      1
+    ],
+    "sensitivity": [
+      {
+        "cap": 0,
+        "fixed_name": "plan_first",
+        "fixed": {
+          "valid": 16,
+          "invalid": 16,
+          "withheld": 16,
+          "loss": 48,
+          "replays": 0
+        },
+        "coordinator": {
+          "valid": 16,
+          "invalid": 16,
+          "withheld": 16,
+          "loss": 48,
+          "replays": 0
+        }
+      },
+      {
+        "cap": 1,
+        "fixed_name": "quote_first",
+        "fixed": {
+          "valid": 20,
+          "invalid": 15,
+          "withheld": 13,
+          "loss": 43,
+          "replays": 8
+        },
+        "coordinator": {
+          "valid": 20,
+          "invalid": 15,
+          "withheld": 13,
+          "loss": 43,
+          "replays": 8
+        }
+      },
+      {
+        "cap": 2,
+        "fixed_name": "blocks_35",
+        "fixed": {
+          "valid": 26,
+          "invalid": 9,
+          "withheld": 13,
+          "loss": 31,
+          "replays": 16
+        },
+        "coordinator": {
+          "valid": 25,
+          "invalid": 12,
+          "withheld": 11,
+          "loss": 35,
+          "replays": 16
+        }
+      },
+      {
+        "cap": 3,
+        "fixed_name": "plan_first",
+        "fixed": {
+          "valid": 35,
+          "invalid": 13,
+          "withheld": 0,
+          "loss": 26,
+          "replays": 24
+        },
+        "coordinator": {
+          "valid": 31,
+          "invalid": 10,
+          "withheld": 7,
+          "loss": 27,
+          "replays": 24
+        }
+      },
+      {
+        "cap": 4,
+        "fixed_name": "blocks_35",
+        "fixed": {
+          "valid": 35,
+          "invalid": 5,
+          "withheld": 8,
+          "loss": 18,
+          "replays": 32
+        },
+        "coordinator": {
+          "valid": 37,
+          "invalid": 6,
+          "withheld": 5,
+          "loss": 17,
+          "replays": 32
+        }
+      },
+      {
+        "cap": 5,
+        "fixed_name": "blocks_05",
+        "fixed": {
+          "valid": 41,
+          "invalid": 3,
+          "withheld": 4,
+          "loss": 10,
+          "replays": 40
+        },
+        "coordinator": {
+          "valid": 44,
+          "invalid": 3,
+          "withheld": 1,
+          "loss": 7,
+          "replays": 40
+        }
+      },
+      {
+        "cap": 6,
+        "fixed_name": "plan_first",
+        "fixed": {
+          "valid": 48,
+          "invalid": 0,
+          "withheld": 0,
+          "loss": 0,
+          "replays": 48
+        },
+        "coordinator": {
+          "valid": 48,
+          "invalid": 0,
+          "withheld": 0,
+          "loss": 0,
+          "replays": 48
+        }
+      }
+    ]
+  }
+}

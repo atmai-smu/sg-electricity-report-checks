@@ -1,0 +1,102 @@
+{
+  "model": {
+    "as_written": {
+      "valid": 8,
+      "invalid": 40,
+      "withheld": 0,
+      "loss": 80,
+      "replays": 0,
+      "source_rows": 0,
+      "median_cpu_ms": 0.003
+    },
+    "cheap_checks": {
+      "valid": 8,
+      "invalid": 0,
+      "withheld": 40,
+      "loss": 40,
+      "replays": 0,
+      "source_rows": 0,
+      "median_cpu_ms": 0.032
+    },
+    "best_fixed": {
+      "valid": 24,
+      "invalid": 0,
+      "withheld": 24,
+      "loss": 24,
+      "replays": 16,
+      "source_rows": 896,
+      "median_cpu_ms": 0.138
+    },
+    "coordinator": {
+      "valid": 24,
+      "invalid": 0,
+      "withheld": 24,
+      "loss": 24,
+      "replays": 16,
+      "source_rows": 896,
+      "median_cpu_ms": 0.127
+    },
+    "full_replay": {
+      "valid": 48,
+      "invalid": 0,
+      "withheld": 0,
+      "loss": 0,
+      "replays": 48,
+      "source_rows": 2688,
+      "median_cpu_ms": 0.351
+    }
+  },
+  "seeded": {
+    "as_written": {
+      "valid": 8,
+      "invalid": 40,
+      "withheld": 0,
+      "loss": 80,
+      "replays": 0,
+      "source_rows": 0,
+      "median_cpu_ms": 0.003
+    },
+    "cheap_checks": {
+      "valid": 16,
+      "invalid": 16,
+      "withheld": 16,
+      "loss": 48,
+      "replays": 0,
+      "source_rows": 0,
+      "median_cpu_ms": 0.031
+    },
+    "best_fixed": {
+      "valid": 26,
+      "invalid": 9,
+      "withheld": 13,
+      "loss": 31,
+      "replays": 16,
+      "source_rows": 896,
+      "median_cpu_ms": 0.138
+    },
+    "coordinator": {
+      "valid": 25,
+      "invalid": 12,
+      "withheld": 11,
+      "loss": 35,
+      "replays": 16,
+      "source_rows": 896,
+      "median_cpu_ms": 0.133
+    },
+    "full_replay": {
+      "valid": 48,
+      "invalid": 0,
+      "withheld": 0,
+      "loss": 0,
+      "replays": 48,
+      "source_rows": 2688,
+      "median_cpu_ms": 0.361
+    }
+  },
+  "generation": {
+    "calls": 144,
+    "seconds": 11.945,
+    "prompt_tokens": 26232,
+    "completion_tokens": 288
+  }
+}
