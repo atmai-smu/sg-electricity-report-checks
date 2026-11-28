@@ -1,6 +1,6 @@
 # Checking Singapore Electricity Forecast Reports: Pilot Study
 
-**Tien Mai**, Singapore Management University. November 2026.
+**The Viet Bui and Tien Mai**, Singapore Management University. November 2026.
 
 This repository contains the report, code, data and model logs for a pilot study of how AI-generated analytical reports should be checked before release. Each report states the mean absolute error (MW) of Singapore's National Electricity Market demand forecast against actual market demand for one four-hour block of one week, computed from public half-hourly data published by the Energy Market Authority (EMA).
 
@@ -10,7 +10,7 @@ A small local language model (Qwen2.5-Coder-1.5B-Instruct) chose the analysis pl
 
 | File | Description |
 |---|---|
-| `pilot_report.pdf` / `.tex` | Two-page report with the design, results and limitations |
+| `pilot_report.pdf` | Technical report (3 pages): design, results and limitations |
 | `DESIGN.txt` | Exploratory design, written before reports were scored |
 | `REPLICATION.txt` | How to reproduce the results; model, runtime and checksums |
 | `pilot.py` | Code (Python 3.9+, standard library only) |
@@ -31,7 +31,7 @@ This replays the saved model responses offline and rewrites the output files. Co
 
 - On the 48 held-out model reports, the quoted figure matched the notebook output in 43 cases, and 35 of those 43 were wrong. To check: in `reports.json`, take records with `family == "model"` in the eight held-out weeks (`DESIGN.txt`), count `quote == receipt`, and among those count `|quote - reference| > 0.005`.
 - Week of 28 July 2025, block 1: the report quoted 137.03 MW (total system demand, root mean square error); recomputing the requested mean absolute error against NEM demand gives 26.14 MW (`reports.json`).
-- Release counts for each policy (for example, 24 correct releases for both budget-matched policies) are in `results.json` and Table 1 of the report.
+- Release counts for each policy (for example, 24 correct releases for both budget-matched policies) are in `results.json` and Table 1 of the report. The 43/35 agreement figures are also stated in Section 3 of the report.
 
 ## Data source
 
@@ -39,4 +39,4 @@ Energy Market Authority of Singapore, Half-Hourly System Demand Data: https://ww
 
 ## Citation
 
-T. Mai. *Checking Singapore Electricity Forecast Reports: Pilot Study and Replication Files.* GitHub repository, Singapore Management University, November 2026. https://github.com/atmai-smu/sg-electricity-report-checks
+T. V. Bui and T. Mai. *Checking Singapore Electricity Forecast Reports: A Pilot Study of Verification Policies.* Technical report and replication files, Singapore Management University, November 2026. https://github.com/atmai-smu/sg-electricity-report-checks
